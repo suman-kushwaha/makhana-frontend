@@ -29,6 +29,7 @@ export default function Footer() {
             Premium quality makhana sourced directly from farmers and
             processed under hygienic conditions.
           </p>
+          
         </div>
 
         {/* Quick Links */}
