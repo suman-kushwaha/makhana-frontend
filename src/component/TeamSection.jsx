@@ -24,22 +24,22 @@ const teamMembers = [
   {
     name: "Manoj Prasad",
     role: "Marketing Manager",
-    image: "public/manoj.jpeg",
+    image: "/manoj.jpeg",
   },
   {
     name: "Suman Kushwaha",
     role: "Brand Manager",
-    image: "public/sumankush.jpeg",
+    image: "/sumankush.jpeg",
   },
   {
     name: "Vikram Kumar",
     role: "Marketing Coordinator",
-    image: "public/vikram.jpeg",
+    image: "/vikram.jpeg",
   },
   {
     name: "Suman Kumar",
     role: "Marketing Associate",
-    image: "public/sumanK.jpg",
+    image: "/sumanK.jpg",
   },
   
 ];
