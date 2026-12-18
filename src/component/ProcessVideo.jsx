@@ -50,7 +50,7 @@ export default function ProcessVideo() {
         <button
           type="button"
           onClick={() => setIsMuted(prev => !prev)}
-          className="pointer-events-auto bg-black/75 text-white text-xs px-3 py-2 rounded-full shadow-lg"
+          className="pointer-events-auto bg-/75 text-white text-xs px-3 py-2 rounded-full shadow-lg"
         >
           {isMuted ? "Sound Off" : "Sound On"}
         </button>
@@ -58,7 +58,7 @@ export default function ProcessVideo() {
         <button
           type="button"
           onClick={() => setIsAutoplay(prev => !prev)}
-          className="pointer-events-auto bg-black/75 text-white text-xs px-3 py-2 rounded-full shadow-lg"
+          className="pointer-events-auto bg-/75 text-white text-xs px-3 py-2 rounded-full shadow-lg"
         >
           {isAutoplay ? "Autoplay On" : "Autoplay Off"}
         </button>
@@ -66,7 +66,7 @@ export default function ProcessVideo() {
         <button
           type="button"
           onClick={() => setIsLoop(prev => !prev)}
-          className="pointer-events-auto bg-black/75 text-white text-xs px-3 py-2 rounded-full shadow-lg"
+          className="pointer-events-auto bg-/75 text-white text-xs px-3 py-2 rounded-full shadow-lg"
         >
           {isLoop ? "Loop On" : "Loop Off"}
         </button>
