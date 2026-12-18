@@ -5,6 +5,7 @@ import { Leaf, Package } from "lucide-react";
 import MakhanaGallery from "../component/MakhanaGallery";
 import OfferPopup from "../component/OfferPopup";
 import TeamSection from "../component/TeamSection";
+import ProcessVideo from "../component/ProcessVideo";
 import "../App.css";
 const products = [
   {
@@ -345,7 +346,7 @@ Email: ${email}
                  rounded-xl overflow-hidden
                  bg-cover bg-center bg-no-repeat
                  border border-gray-300
-                 shadow-xl shadow-black/20" style={{ backgroundImage: "url('/makhana process.jpg')" }}>
+                 shadow-xl shadow-black/20" style={{ backgroundImage: "url('/whtWeDo.jpg')" }}>
         </div>
 
         {/* Right - Content */}
@@ -595,37 +596,68 @@ Email: ${email}
       </svg>
     </div>
 
-    <section className="px-6 md:px-16 py-16" style={{ backgroundColor: '#f7f7ee' }}>
+
+    <section
+      className="px-5 md:px-10 lg:px-16 py-16 md:py-20"
+      style={{ backgroundColor: "#f7f7ee" }}
+    >
       <div className="max-w-6xl mx-auto scroll-reveal">
 
         {/* SECTION HEADING */}
-        <div className="text-center mb-12" >
-          <h2 className="text-3xl md:text-4xl font-semibold text-green-700 tracking-tight mb-4" style={{ fontFamily: "'Playfair Display',serif", fontWeight: '900' }}>
+        <div className="text-center mb-12">
+          <h2
+            className="text-3xl md:text-4xl font-semibold text-green-700 tracking-tight mb-4"
+            style={{
+              fontFamily: "'Playfair Display', serif",
+              fontWeight: "900",
+            }}
+          >
             What We Do
           </h2>
 
-          <p className="text-gray-600 max-w-2xl mx-auto">
+          <p className="text-gray-600 max-w-2xl mx-auto leading-relaxed">
             At HSSM FOODS PRIVATE LIMITED, we deliver premium makhana
-            products from farm to table, focusing on quality, hygiene, and taste.
+            products from farm to table, focusing on quality, hygiene,
+            and taste.
           </p>
         </div>
 
-        {/* IMAGE BACKGROUND + FLOATING CONTENT */}
-        <div className="what-we-do-wrapper">
+        {/* VIDEO + FLOATING CONTENT */}
+        <div className="flex flex-col gap-0">
 
-          {/* BACKGROUND IMAGE */}
-          <div className="what-we-do-image">
-            {/* Add your image as the background in CSS */}
+          {/* VIDEO */}
+          <div
+            className="
+             relative z-0
+             w-full h-auto sm:h-[360px]
+             rounded-2xl overflow-hidden
+             md:h-[480px]
+             lg:h-[680px]
+             shadow-xl shadow-black/20
+"
+          >
+            <ProcessVideo />
           </div>
 
           {/* FLOATING CONTENT CARD */}
-          <div className="what-we-do-content">
+          <div
+            className="
+                relative z-10
+  w-full
+  mt-5
+  bg-white
+  rounded-2xl
+  border border-gray-200
+  shadow-[0_15px_40px_rgba(0,0,0,0.12)]
+  p-6 sm:p-8 md:p-10
+"
+          >
 
-            <span className="what-we-do-label">
+            <span className="text-xs font-semibold tracking-[3px] text-[#b58a45]">
               OUR EXPERTISE
             </span>
 
-            <h3 className="text-2xl md:text-3xl font-semibold text-[#263c50] mb-3">
+            <h3 className="text-2xl md:text-3xl font-semibold text-[#263c50] mt-3 mb-3">
               From Farm to Every Table
             </h3>
 
@@ -634,48 +666,77 @@ Email: ${email}
               ensuring quality and care from sourcing to distribution.
             </p>
 
-            <div className="what-we-do-points">
+            {/* EXPERTISE POINTS */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
               {[
                 {
                   number: "01",
                   title: "Sourcing & Farming",
-                  description: "Direct farmer partnerships"
+                  description: "Direct farmer partnerships",
                 },
                 {
                   number: "02",
                   title: "Processing & Grading",
-                  description: "Hygienic cleaning and roasting"
+                  description: "Hygienic cleaning and roasting",
                 },
                 {
                   number: "03",
                   title: "Wholesale Distribution",
-                  description: "Bulk supply across India"
+                  description: "Bulk supply across India",
                 },
                 {
                   number: "04",
                   title: "Private Labeling & B2B",
-                  description: "Custom branding solutions"
+                  description: "Custom branding solutions",
                 },
                 {
                   number: "05",
-                  title: "Export & Logistics ",
-                  description: "Expanding and growing globally "
-                }
-              ].map((item) => (<div className="what-we-do-point" key={item.number}>
+                  title: "Export & Logistics",
+                  description: "Expanding and growing globally",
+                },
+              ].map((item) => (
+                <div
+                  key={item.number}
+                  className="
+                group
+                rounded-xl
+                border border-gray-200
+                bg-[#fafaf7]
+                px-4 py-4
+                transition-all duration-300
+                hover:-translate-y-1
+                hover:shadow-md
+                hover:border-orange-200
+              "
+                >
+                  <div className="flex items-start gap-3">
 
+                    <span className="text-xs font-semibold text-[#b58a45] mt-1">
+                      {item.number}
+                    </span>
 
-                <div>
-                  <h4>{item.title}</h4>
-                  <p>{item.description}</p>
+                    <div>
+                      <h4 className="text-sm font-medium text-[#263c50]">
+                        {item.title}
+                      </h4>
+
+                      <p className="text-xs text-gray-500 mt-1 leading-relaxed">
+                        {item.description}
+                      </p>
+                    </div>
+
+                  </div>
                 </div>
-              </div>))}
+              ))}
+
             </div>
-
           </div>
-        </div>
 
+        </div>
       </div>
     </section>
+
 
 
     {/* Featured Products */}

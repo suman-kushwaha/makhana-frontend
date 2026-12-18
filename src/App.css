@@ -1,42 +1,46 @@
-
 /* WHAT WE DO SECTION */
 
 .what-we-do-wrapper {
   position: relative;
-  min-height: 620px;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
   align-items: center;
-  
+  width: 100%;
+  gap: 28px;
+  min-height: auto;
 }
 
-/* Background image area */
+/* VIDEO */
 .what-we-do-image {
-  position: absolute;
-  inset: 0;
-  width: 75%;
-  height: 100%;
-  border-radius: 24px;
-  background-image: url("/whtWeDo.jpg");
-  background-size: cover;
-  background-position: center;
+  position: relative;
+  inset: auto;
+  transform: none;
+  width: 100%;
+  height: 430px;
+  border-radius: 22px;
+  overflow: hidden;
+  z-index: 1;
+  min-width: 0;
 }
 
-/* Floating content card */
+/* CONTENT */
 .what-we-do-content {
   position: relative;
+  inset: auto;
+  transform: none;
   z-index: 2;
-  width: 52%;
-  margin-left: auto;
-  padding: 38px;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 30px;
   background: #fff;
-  border-top: 6px solid #cdb010;
+  border-top: 5px solid #cdb010;
   border-radius: 18px;
-  box-shadow: 0 20px 55px rgba(8, 8, 6, 0.12);
+  box-shadow: 0 15px 40px rgba(8, 8, 6, 0.10);
 }
 
 .what-we-do-label {
   display: inline-block;
-  
   color: #b99456;
   font-size: 11px;
   font-weight: 700;
@@ -45,33 +49,26 @@
 }
 
 .what-we-do-points {
-   display: grid;
-   
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 9px;
 }
 
 .what-we-do-point {
-  display:flex;
-  
-  justify-content:flex-start;
+  display: flex;
   gap: 12px;
-  padding: 16px 20px 16px 28px;
+  padding: 12px 14px;
   border: 1px solid #eee9df;
   border-radius: 12px;
   background: #faf9f6;
   transition: all 0.3s ease;
 }
 
-.what-we-do-point:last-child {
-  border-bottom: none;
-}
-
 .what-we-do-number {
   color: #b99456;
   font-size: 13px;
   font-weight: 700;
- flex-shrink: 0;
+  flex-shrink: 0;
 }
 
 .what-we-do-point h4 {
@@ -80,12 +77,6 @@
   font-weight: 600;
   margin-bottom: 5px;
 }
-.what-we-do-point:hover {
-  background: #fff;
-  border-color: #c49a53;
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
-}
 
 .what-we-do-point p {
   color: #777;
@@ -93,22 +84,35 @@
   line-height: 1.5;
 }
 
+.what-we-do-point:hover {
+  background: #fff;
+  border-color: #c49a53;
+  transform: translateY(-2px);
+}
+
+/* TABLET */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .what-we-do-wrapper {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+
+  .what-we-do-image {
+    height: 380px;
+  }
+
+  .what-we-do-content {
+    padding: 22px;
+  }
+}
+
 /* MOBILE */
 @media (max-width: 768px) {
   .what-we-do-wrapper {
-    min-height: auto;
     display: flex;
     flex-direction: column;
-   
-
     gap: 0;
-     align-items: center;
-  }
-
-  .what-we-do-points {
-    grid-template-columns: 1fr;
-    gap: 10px;
-
+    align-items: center;
   }
 
   .what-we-do-image {
@@ -119,19 +123,23 @@
   }
 
   .what-we-do-content {
-     position: relative;
-    width: 92%;
-    margin: -25px auto 0;
+    position: relative;
+    width: 94%;
+    margin: -18px auto 0;
     padding: 24px 20px;
     border-radius: 16px;
-    z-index: 2;
+  }
+
+  .what-we-do-points {
+    grid-template-columns: 1fr;
+    gap: 10px;
   }
 
   .what-we-do-point {
-    gap: 12px;
-    padding: 12px ;
+    padding: 12px;
   }
 }
+
 
 /* /* ==========================================
    VEENUTS — EDITORIAL TEAM SHOWCASE
@@ -158,7 +166,7 @@
   font-size: clamp(40px, 9vw,80px);
   font-weight: 300;
   line-height: 0.95;
-  letter-spacing: 6px;
+  letter-spacing: 3px;
   text-transform: uppercase;
   color: #3f3f3d;
   margin-bottom: 85px;
@@ -304,7 +312,7 @@
   .core-team-heading {
     font-size: 52px;
     margin-bottom: 40px;
-    letter-spacing: 5px;
+    letter-spacing: 2px;
   }
 
   /* Show desktop-style grid */
